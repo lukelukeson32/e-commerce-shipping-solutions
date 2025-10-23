@@ -1,1 +1,3 @@
 # E-commerce Shipping Solutions
+
+A Clarity smart contract for e-commerce fulfillment that integrates carrier services and manages shipment workflows. Merchants can create shipments with carrier selection, generate tracking numbers, and monitor delivery status. The contract owner configures carrier rate tables with base rates and per-pound pricing. Each shipment captures origin/destination zip codes, weight, and calculated rates. Status updates flow through the shipment lifecycle (created → in-transit → delivered). The implementation uses Clarity maps to organize shipment records and carrier pricing data efficiently.
